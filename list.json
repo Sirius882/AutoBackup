@@ -1,0 +1,6 @@
+{
+    "sources": ["C:\\example1", "E:\\example2"],
+    "targets": ["D:/Backup", "G:/我的云端硬盘/Backup"],
+    "workers": 16,
+    "ignore": ["E:/example2/example3", ".cache/", "example4*.zip", "temp/"]
+}
